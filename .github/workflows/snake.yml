@@ -10,16 +10,24 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
 jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v6
+
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#4F46E5&color_dots=#ebedf0,#c7d2fe,#818cf8,#4f46e5,#312e81
-            dist/snake-dark.svg?palette=github-dark&color_snake=#22D3EE&color_dots=#161b22,#312e81,#4338ca,#6366f1,#a5b4fc
+            dist/snake.svg?color_snake=#22D3EE&color_dots=#211C40,#3B2869,#623BB0,#8B5CF6,#22D3EE
+
+      - name: Add dark panel
+        run: python scripts/frame-snake.py dist/snake.svg
 
       - uses: crazy-max/ghaction-github-pages@v5
         with:
