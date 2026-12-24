@@ -1,1 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 110" width="100%" role="img"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B0B1A"/><stop offset="1" stop-color="#15122E"/></linearGradient><linearGradient id="neon"><stop stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#51477F" stroke-width=".7"/></pattern><clipPath id="clip"><rect x="2" y="2" width="996" height="106" rx="15"/></clipPath></defs><style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#E6E6FF}.wave0{animation:drift 19s linear infinite}.wave1{animation:drift 25s linear infinite}.wave2{animation:drift 32s linear infinite}@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-500px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="1" y="1" width="998" height="108" rx="16" fill="url(#bg)" stroke="#2E2A5E" stroke-width="2"/><rect x="2" y="2" width="996" height="106" rx="15" fill="url(#grid)" opacity=".36"/><g clip-path="url(#clip)"><g class="wave0"><path d="M0 65 C83 46 167 46 250 65 S417 84 500 65 C583 46 667 46 750 65 S917 84 1000 65 C1083 46 1167 46 1250 65 S1417 84 1500 65 C1583 46 1667 46 1750 65 S1917 84 2000 65 L2000 300 L0 300 Z" fill="url(#neon)" opacity=".34"/></g><g class="wave1"><path d="M0 80 C83 65 167 65 250 80 S417 95 500 80 C583 65 667 65 750 80 S917 95 1000 80 C1083 65 1167 65 1250 80 S1417 95 1500 80 C1583 65 1667 65 1750 80 S1917 95 2000 80 L2000 300 L0 300 Z" fill="url(#neon)" opacity=".45"/></g><g class="wave2"><path d="M0 93 C83 82 167 82 250 93 S417 104 500 93 C583 82 667 82 750 93 S917 104 1000 93 C1083 82 1167 82 1250 93 S1417 104 1500 93 C1583 82 1667 82 1750 93 S1917 104 2000 93 L2000 300 L0 300 Z" fill="url(#neon)" opacity=".65"/></g></g><text x="500" y="40" font-size="20" style="fill:#E6E6FF" text-anchor="middle" font-weight="700">Thanks for visiting</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="100%" role="img" aria-label="Thanks for visiting">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0B0B1A"/>
+    <stop offset="100%" stop-color="#15122E"/>
+  </linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#8B5CF6"/>
+    <stop offset="50%" stop-color="#6366F1"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#51477F" stroke-width="0.7"/>
+  </pattern>
+  <linearGradient id="neon-crest" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#22D3EE"/>
+    <stop offset="50%" stop-color="#A78BFA"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
+  </linearGradient>
+  <clipPath id="clip"><rect x="1.5" y="1.5" width="997" height="117" rx="15"/></clipPath>
+  
+  <mask id="wm0">
+    <path class="w0" d="M -460.0 68.0 C -378.8 54.0 -291.2 54.0 -210.0 68.0 S -41.2 82.0 40.0 68.0 S 208.8 54.0 290.0 68.0 S 458.8 82.0 540.0 68.0 S 708.8 54.0 790.0 68.0 S 958.8 82.0 1040.0 68.0 S 1208.8 54.0 1290.0 68.0 S 1458.8 82.0 1540.0 68.0 S 1708.8 54.0 1790.0 68.0 S 1958.8 82.0 2040.0 68.0 L 2040.0 160.0 L -460.0 160.0 Z" fill="#fff"/>
+  </mask>
+
+  <mask id="wm1">
+    <path class="w1" d="M -440.0 82.0 C -339.2 71.0 -230.8 71.0 -130.0 82.0 S 79.2 93.0 180.0 82.0 S 389.2 71.0 490.0 82.0 S 699.2 93.0 800.0 82.0 S 1009.2 71.0 1110.0 82.0 S 1319.2 93.0 1420.0 82.0 S 1629.2 71.0 1730.0 82.0 S 1939.2 93.0 2040.0 82.0 S 2249.2 71.0 2350.0 82.0 S 2559.2 93.0 2660.0 82.0 L 2660.0 160.0 L -440.0 160.0 Z" fill="#fff"/>
+  </mask>
+
+  <mask id="wm2">
+    <path class="w2" d="M -450.0 95.0 C -326.5 87.0 -193.5 87.0 -70.0 95.0 S 186.5 103.0 310.0 95.0 S 566.5 87.0 690.0 95.0 S 946.5 103.0 1070.0 95.0 S 1326.5 87.0 1450.0 95.0 S 1706.5 103.0 1830.0 95.0 S 2086.5 87.0 2210.0 95.0 S 2466.5 103.0 2590.0 95.0 L 2590.0 160.0 L -450.0 160.0 Z" fill="#fff"/>
+  </mask>
+</defs>
+<style>
+  text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  .w0{animation:drift0 14s linear infinite}@keyframes drift0{from{transform:translateX(0)}to{transform:translateX(-500px)}}
+.w1{animation:drift1 20s linear infinite}@keyframes drift1{from{transform:translateX(0)}to{transform:translateX(-620px)}}
+.w2{animation:drift2 28s linear infinite}@keyframes drift2{from{transform:translateX(0)}to{transform:translateX(-760px)}}
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+</style>
+<rect x="1" y="1" width="998" height="118" rx="16" fill="url(#bg)" stroke="#2E2A5E" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="116" rx="15" fill="url(#grid)" opacity="0.30"/>
+<g clip-path="url(#clip)">
+  
+    <rect x="0" y="0" width="1000" height="120" fill="url(#neon)" opacity="0.2" mask="url(#wm0)"/>
+    <path class="w0" d="M -460.0 68.0 C -378.8 54.0 -291.2 54.0 -210.0 68.0 S -41.2 82.0 40.0 68.0 S 208.8 54.0 290.0 68.0 S 458.8 82.0 540.0 68.0 S 708.8 54.0 790.0 68.0 S 958.8 82.0 1040.0 68.0 S 1208.8 54.0 1290.0 68.0 S 1458.8 82.0 1540.0 68.0 S 1708.8 54.0 1790.0 68.0 S 1958.8 82.0 2040.0 68.0" fill="none" stroke="url(#neon-crest)" stroke-width="1.2" opacity="0.45"/>
+
+    <rect x="0" y="0" width="1000" height="120" fill="url(#neon)" opacity="0.3" mask="url(#wm1)"/>
+    <path class="w1" d="M -440.0 82.0 C -339.2 71.0 -230.8 71.0 -130.0 82.0 S 79.2 93.0 180.0 82.0 S 389.2 71.0 490.0 82.0 S 699.2 93.0 800.0 82.0 S 1009.2 71.0 1110.0 82.0 S 1319.2 93.0 1420.0 82.0 S 1629.2 71.0 1730.0 82.0 S 1939.2 93.0 2040.0 82.0 S 2249.2 71.0 2350.0 82.0 S 2559.2 93.0 2660.0 82.0" fill="none" stroke="url(#neon-crest)" stroke-width="1.2" opacity="0.55"/>
+
+    <rect x="0" y="0" width="1000" height="120" fill="url(#neon)" opacity="0.46" mask="url(#wm2)"/>
+    <path class="w2" d="M -450.0 95.0 C -326.5 87.0 -193.5 87.0 -70.0 95.0 S 186.5 103.0 310.0 95.0 S 566.5 87.0 690.0 95.0 S 946.5 103.0 1070.0 95.0 S 1326.5 87.0 1450.0 95.0 S 1706.5 103.0 1830.0 95.0 S 2086.5 87.0 2210.0 95.0 S 2466.5 103.0 2590.0 95.0" fill="none" stroke="url(#neon-crest)" stroke-width="1.2" opacity="0.71"/>
+</g>
+<text x="500.0" y="41" font-size="16" fill="#E6E6FF" text-anchor="middle" font-weight="600"><tspan fill="#22D3EE">//</tspan> thanks for visiting <tspan fill="#A78BFA">✦</tspan></text>
+</svg>

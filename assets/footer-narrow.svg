@@ -1,1 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 85" width="100%" role="img"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B0B1A"/><stop offset="1" stop-color="#15122E"/></linearGradient><linearGradient id="neon"><stop stop-color="#8B5CF6"/><stop offset="1" stop-color="#22D3EE"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#51477F" stroke-width=".7"/></pattern><clipPath id="clip"><rect x="2" y="2" width="396" height="81" rx="15"/></clipPath></defs><style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#E6E6FF}.wave0{animation:drift 19s linear infinite}.wave1{animation:drift 25s linear infinite}.wave2{animation:drift 32s linear infinite}@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-500px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="1" y="1" width="398" height="83" rx="16" fill="url(#bg)" stroke="#2E2A5E" stroke-width="2"/><rect x="2" y="2" width="396" height="81" rx="15" fill="url(#grid)" opacity=".36"/><g clip-path="url(#clip)"><g class="wave0"><path d="M0 40 C83 21 167 21 250 40 S417 59 500 40 C583 21 667 21 750 40 S917 59 1000 40 C1083 21 1167 21 1250 40 S1417 59 1500 40 C1583 21 1667 21 1750 40 S1917 59 2000 40 L2000 300 L0 300 Z" fill="url(#neon)" opacity=".34"/></g><g class="wave1"><path d="M0 55 C83 40 167 40 250 55 S417 70 500 55 C583 40 667 40 750 55 S917 70 1000 55 C1083 40 1167 40 1250 55 S1417 70 1500 55 C1583 40 1667 40 1750 55 S1917 70 2000 55 L2000 300 L0 300 Z" fill="url(#neon)" opacity=".45"/></g><g class="wave2"><path d="M0 68 C83 57 167 57 250 68 S417 79 500 68 C583 57 667 57 750 68 S917 79 1000 68 C1083 57 1167 57 1250 68 S1417 79 1500 68 C1583 57 1667 57 1750 68 S1917 79 2000 68 L2000 300 L0 300 Z" fill="url(#neon)" opacity=".65"/></g></g><text x="200" y="30" font-size="15" style="fill:#E6E6FF" text-anchor="middle">Thanks for visiting</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 96" width="100%" role="img" aria-label="Thanks for visiting">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0B0B1A"/>
+    <stop offset="100%" stop-color="#15122E"/>
+  </linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#8B5CF6"/>
+    <stop offset="50%" stop-color="#6366F1"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
+  </linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#51477F" stroke-width="0.7"/>
+  </pattern>
+  <linearGradient id="neon-crest" x1="0" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#22D3EE"/>
+    <stop offset="50%" stop-color="#A78BFA"/>
+    <stop offset="100%" stop-color="#22D3EE"/>
+  </linearGradient>
+  <clipPath id="clip"><rect x="1.5" y="1.5" width="397" height="93" rx="15"/></clipPath>
+  
+  <mask id="wm0">
+    <path class="w0" d="M -280.0 54.0 C -228.0 45.0 -172.0 45.0 -120.0 54.0 S -12.0 63.0 40.0 54.0 S 148.0 45.0 200.0 54.0 S 308.0 63.0 360.0 54.0 S 468.0 45.0 520.0 54.0 S 628.0 63.0 680.0 54.0 S 788.0 45.0 840.0 54.0 S 948.0 63.0 1000.0 54.0 S 1108.0 45.0 1160.0 54.0 S 1268.0 63.0 1320.0 54.0 L 1320.0 136.0 L -280.0 136.0 Z" fill="#fff"/>
+  </mask>
+
+  <mask id="wm1">
+    <path class="w1" d="M -220.0 66.0 C -155.0 59.0 -85.0 59.0 -20.0 66.0 S 115.0 73.0 180.0 66.0 S 315.0 59.0 380.0 66.0 S 515.0 73.0 580.0 66.0 S 715.0 59.0 780.0 66.0 S 915.0 73.0 980.0 66.0 S 1115.0 59.0 1180.0 66.0 S 1315.0 73.0 1380.0 66.0 L 1380.0 136.0 L -220.0 136.0 Z" fill="#fff"/>
+  </mask>
+
+  <mask id="wm2">
+    <path class="w2" d="M -170.0 78.0 C -92.0 73.0 -8.0 73.0 70.0 78.0 S 232.0 83.0 310.0 78.0 S 472.0 73.0 550.0 78.0 S 712.0 83.0 790.0 78.0 S 952.0 73.0 1030.0 78.0 S 1192.0 83.0 1270.0 78.0 S 1432.0 73.0 1510.0 78.0 S 1672.0 83.0 1750.0 78.0 L 1750.0 136.0 L -170.0 136.0 Z" fill="#fff"/>
+  </mask>
+</defs>
+<style>
+  text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  .w0{animation:drift0 14s linear infinite}@keyframes drift0{from{transform:translateX(0)}to{transform:translateX(-320px)}}
+.w1{animation:drift1 20s linear infinite}@keyframes drift1{from{transform:translateX(0)}to{transform:translateX(-400px)}}
+.w2{animation:drift2 28s linear infinite}@keyframes drift2{from{transform:translateX(0)}to{transform:translateX(-480px)}}
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+  }
+</style>
+<rect x="1" y="1" width="398" height="94" rx="16" fill="url(#bg)" stroke="#2E2A5E" stroke-width="2"/>
+<rect x="2" y="2" width="396" height="92" rx="15" fill="url(#grid)" opacity="0.30"/>
+<g clip-path="url(#clip)">
+  
+    <rect x="0" y="0" width="400" height="96" fill="url(#neon)" opacity="0.2" mask="url(#wm0)"/>
+    <path class="w0" d="M -280.0 54.0 C -228.0 45.0 -172.0 45.0 -120.0 54.0 S -12.0 63.0 40.0 54.0 S 148.0 45.0 200.0 54.0 S 308.0 63.0 360.0 54.0 S 468.0 45.0 520.0 54.0 S 628.0 63.0 680.0 54.0 S 788.0 45.0 840.0 54.0 S 948.0 63.0 1000.0 54.0 S 1108.0 45.0 1160.0 54.0 S 1268.0 63.0 1320.0 54.0" fill="none" stroke="url(#neon-crest)" stroke-width="1.2" opacity="0.45"/>
+
+    <rect x="0" y="0" width="400" height="96" fill="url(#neon)" opacity="0.3" mask="url(#wm1)"/>
+    <path class="w1" d="M -220.0 66.0 C -155.0 59.0 -85.0 59.0 -20.0 66.0 S 115.0 73.0 180.0 66.0 S 315.0 59.0 380.0 66.0 S 515.0 73.0 580.0 66.0 S 715.0 59.0 780.0 66.0 S 915.0 73.0 980.0 66.0 S 1115.0 59.0 1180.0 66.0 S 1315.0 73.0 1380.0 66.0" fill="none" stroke="url(#neon-crest)" stroke-width="1.2" opacity="0.55"/>
+
+    <rect x="0" y="0" width="400" height="96" fill="url(#neon)" opacity="0.46" mask="url(#wm2)"/>
+    <path class="w2" d="M -170.0 78.0 C -92.0 73.0 -8.0 73.0 70.0 78.0 S 232.0 83.0 310.0 78.0 S 472.0 73.0 550.0 78.0 S 712.0 83.0 790.0 78.0 S 952.0 73.0 1030.0 78.0 S 1192.0 83.0 1270.0 78.0 S 1432.0 73.0 1510.0 78.0 S 1672.0 83.0 1750.0 78.0" fill="none" stroke="url(#neon-crest)" stroke-width="1.2" opacity="0.71"/>
+</g>
+<text x="200.0" y="33" font-size="14" fill="#E6E6FF" text-anchor="middle" font-weight="600"><tspan fill="#22D3EE">//</tspan> thanks for visiting <tspan fill="#A78BFA">✦</tspan></text>
+</svg>

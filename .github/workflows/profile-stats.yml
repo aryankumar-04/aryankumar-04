@@ -25,7 +25,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&bg_color=0B0B1A&title_color=22D3EE&text_color=E6E6FF&icon_color=8B5CF6&border_color=2E2A5E&border_radius=12
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide=contribs&line_height=30&card_width=480&disable_animations=true&bg_color=135,0B0B1A,15122E&title_color=22D3EE&text_color=E6E6FF&icon_color=8B5CF6&ring_color=8B5CF6&border_color=2E2A5E&border_radius=12
           path: .generated-profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -33,7 +33,7 @@ jobs:
       - name: Generate contribution streak
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          options: user=${{ github.repository_owner }}&background=0B0B1A&border=2E2A5E&stroke=2E2A5E&ring=8B5CF6&fire=22D3EE&currStreakNum=E6E6FF&sideNums=E6E6FF&currStreakLabel=22D3EE&sideLabels=9A96C4&dates=9A96C4&border_radius=12&card_width=480&card_height=220&disable_animations=true
+          options: user=${{ github.repository_owner }}&background=135,0B0B1A,15122E&border=2E2A5E&stroke=2E2A5E&ring=8B5CF6&fire=22D3EE&currStreakNum=E6E6FF&sideNums=E6E6FF&currStreakLabel=22D3EE&sideLabels=9A96C4&dates=9A96C4&border_radius=12&card_width=480&card_height=195&disable_animations=true
           path: .generated-profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 

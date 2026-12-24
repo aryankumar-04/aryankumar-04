@@ -3,13 +3,13 @@
 <picture><source media="(max-width: 600px)" srcset="./assets/header-narrow.svg"><img src="./assets/header.svg" alt="Aryan Kumar Gupta — Software Engineer, AI and Computer Vision, Full-Stack Development" width="100%"></picture>
 <picture><source media="(max-width: 600px)" srcset="./assets/typing-narrow.svg"><img src="./assets/typing.svg" alt="Software Engineer, AI &amp; Computer Vision, Full-Stack Development" width="100%"></picture>
 
-<a href="https://www.linkedin.com/in/aryankumargupta04"><img src="./assets/contact-linkedin.svg" alt="LinkedIn" height="42"></a> <a href="https://x.com/aryankumar_04"><img src="./assets/contact-x.svg" alt="X" height="42"></a> <a href="mailto:contact.aryankgupta@gmail.com"><img src="./assets/contact-email.svg" alt="Email" height="42"></a> <a href="https://portfolio-website-p3d7.onrender.com/"><img src="./assets/contact-portfolio.svg" alt="Portfolio" height="42"></a>
+<a href="https://www.linkedin.com/in/aryankumargupta04"><img src="./assets/contact-linkedin.svg" alt="LinkedIn" height="40"></a> <a href="https://x.com/aryankumar_04"><img src="./assets/contact-x.svg" alt="X" height="40"></a> <a href="mailto:contact.aryankgupta@gmail.com"><img src="./assets/contact-email.svg" alt="Email" height="40"></a> <a href="https://portfolio-website-p3d7.onrender.com/"><img src="./assets/contact-portfolio.svg" alt="Portfolio" height="40"></a>
 
 </div>
 
 ## About me
 
-<picture><source media="(max-width: 600px)" srcset="./assets/about-narrow.svg"><img src="./assets/about.svg" alt="Hi, I’m Aryan, a software engineer from India. I build web apps, desktop tools and computer vision projects." width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/about-narrow.svg"><img src="./assets/about.svg" alt="Hi, I'm Aryan, a software engineer from India. I build web apps, desktop tools and computer vision projects." width="100%"></picture>
 
 ## Featured projects
 
