@@ -531,7 +531,7 @@ def build_footer_wide(theme: str) -> str:
     STRIP_Y = 96
     FIELD_H = 96  # exact 12 * 8px
 
-    # Clear zone behind "// thanks for visiting ✦": x in [336, 664]
+    # Clear zone behind "// thanks for visiting": x in [336, 664]
     cols = [
         # Left flank
         (24,  4, 12.0, -2.0, "blue",   ["BLOCK", "0", "1", "{"]),
@@ -585,7 +585,7 @@ def build_footer_wide(theme: str) -> str:
   </g>
 </g>
 <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="{PANEL_RADIUS}" fill="none" stroke="{p["border"]}" stroke-width="1"/>
-<text x="500" y="54" font-size="16" fill="{p["text"]}" text-anchor="middle" font-weight="600"><tspan fill="{p["orange"]}">//</tspan> thanks for visiting <tspan fill="{p["blue"]}">✦</tspan></text>
+<text x="500" y="54" font-size="16" fill="{p["text"]}" text-anchor="middle" font-weight="600"><tspan fill="{p["orange"]}">//</tspan> thanks for visiting</text>
 </svg>
 '''
 
@@ -637,7 +637,7 @@ def build_footer_narrow(theme: str) -> str:
   </g>
 </g>
 <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="{PANEL_RADIUS}" fill="none" stroke="{p["border"]}" stroke-width="1"/>
-<text x="200" y="42" font-size="14" fill="{p["text"]}" text-anchor="middle" font-weight="600"><tspan fill="{p["orange"]}">//</tspan> thanks for visiting <tspan fill="{p["blue"]}">✦</tspan></text>
+<text x="200" y="42" font-size="14" fill="{p["text"]}" text-anchor="middle" font-weight="600"><tspan fill="{p["orange"]}">//</tspan> thanks for visiting</text>
 </svg>
 '''
 
