@@ -9,9 +9,12 @@ and emits ``-light.svg`` and ``-dark.svg`` variants without relying on
 
 from __future__ import annotations
 
+import argparse
+import importlib
 import re
 import sys
 import xml.etree.ElementTree as ET
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -21,17 +24,21 @@ SCRIPTS = Path(__file__).resolve().parent
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
-from seasons import christmas
+from seasons import christmas, diwali, holi
+from seasons.dates import emit_warnings, resolve_season
 
-# Season switch for header & footer SVGs (does NOT auto-switch by date).
-# Set to "none" to restore the default code-matrix design, or pick a season
-# registered in SEASONS below (e.g. "christmas").
-# After changing, rebuild from repo root:  python scripts/build-theme.py
-SEASON = "christmas"
+none_season = importlib.import_module("seasons.none")
 
+# Registered modular seasons (each exposes build_header_wide/narrow & build_footer_wide/narrow)
 SEASONS = {
+    "none": none_season,
     "christmas": christmas,
+    "holi": holi,
+    "diwali": diwali,
 }
+
+# Default mode when invoked without --season (uses Asia/Kolkata date via scripts/seasons.json).
+SEASON = "auto"
 
 # Official Flexoki palette — UI colours MUST come exclusively from this dict.
 PALETTE = {
@@ -1024,67 +1031,97 @@ def build_tag(src_path: Path, theme: str) -> str:
 # ---------------------------------------------------------------------------
 
 def main() -> None:
+    parser = argparse.ArgumentParser(
+        description="Build seasonal header & footer SVGs (and optionally all Flexoki assets)."
+    )
+    parser.add_argument(
+        "--season",
+        choices=("auto", "none", "christmas", "holi", "diwali"),
+        default=SEASON,
+        help="Season to render (default: auto, resolved via scripts/seasons.json in Asia/Kolkata).",
+    )
+    parser.add_argument(
+        "--date",
+        help="Optional ISO date YYYY-MM-DD used when --season is auto.",
+    )
+    parser.add_argument(
+        "--out-dir",
+        type=Path,
+        default=ASSETS,
+        help="Output directory for generated SVGs (default: assets/).",
+    )
+    parser.add_argument(
+        "--all",
+        action="store_true",
+        help="Also rebuild non-seasonal SVGs (typing, about, skills, contacts, tags).",
+    )
+    args = parser.parse_args()
+
+    out_dir: Path = args.out_dir
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    if args.season == "auto":
+        target_day = date.fromisoformat(args.date) if args.date else None
+        active_season, warnings = resolve_season(target_day)
+        emit_warnings(warnings)
+    else:
+        active_season = args.season
+
+    season_mod = SEASONS.get(active_season)
+    if season_mod is None:
+        valid = ", ".join(sorted(SEASONS))
+        raise SystemExit(f"Unknown season {active_season!r}. Valid options: {valid}")
+
+    print(f"Building season: {active_season}")
     generated: list[Path] = []
-    season_mod = SEASONS.get(SEASON)
-    if SEASON != "none" and season_mod is None:
-        valid = ", ".join(["none", *sorted(SEASONS)])
-        raise SystemExit(f"Unknown SEASON {SEASON!r}. Valid options: {valid}")
 
     for theme in ("light", "dark"):
-        # Header & footer (seasonal Easter egg when SEASON != "none")
-        if season_mod is not None:
-            p = PALETTE[theme]
-            hf_builders = (
-                (f"header-{theme}.svg", lambda t, _m=season_mod, _p=p: _m.build_header_wide(t, _p)),
-                (f"header-narrow-{theme}.svg", lambda t, _m=season_mod, _p=p: _m.build_header_narrow(t, _p)),
-                (f"footer-{theme}.svg", lambda t, _m=season_mod, _p=p: _m.build_footer_wide(t, _p)),
-                (f"footer-narrow-{theme}.svg", lambda t, _m=season_mod, _p=p: _m.build_footer_narrow(t, _p)),
-            )
-        else:
-            hf_builders = (
-                (f"header-{theme}.svg", build_header_wide),
-                (f"header-narrow-{theme}.svg", build_header_narrow),
-                (f"footer-{theme}.svg", build_footer_wide),
-                (f"footer-narrow-{theme}.svg", build_footer_narrow),
-            )
+        p = PALETTE[theme]
+        hf_builders = (
+            (f"header-{theme}.svg", lambda t, _m=season_mod, _p=p: _m.build_header_wide(t, _p)),
+            (f"header-narrow-{theme}.svg", lambda t, _m=season_mod, _p=p: _m.build_header_narrow(t, _p)),
+            (f"footer-{theme}.svg", lambda t, _m=season_mod, _p=p: _m.build_footer_wide(t, _p)),
+            (f"footer-narrow-{theme}.svg", lambda t, _m=season_mod, _p=p: _m.build_footer_narrow(t, _p)),
+        )
         for out_name, builder in hf_builders:
-            out = ASSETS / out_name
+            out = out_dir / out_name
             write_svg(out, builder(theme))
             generated.append(out)
 
-        # Typing & about (recoloured only, animations preserved)
-        for base in ("typing", "typing-narrow"):
-            out = ASSETS / f"{base}-{theme}.svg"
-            write_svg(out, build_typing(f"{base}.svg", theme))
-            generated.append(out)
+        if args.all:
+            # Typing & about (recoloured only, animations preserved)
+            for base in ("typing", "typing-narrow"):
+                out = out_dir / f"{base}-{theme}.svg"
+                write_svg(out, build_typing(f"{base}.svg", theme))
+                generated.append(out)
 
-        for base in ("about", "about-narrow"):
-            out = ASSETS / f"{base}-{theme}.svg"
-            write_svg(out, build_about(f"{base}.svg", theme))
-            generated.append(out)
+            for base in ("about", "about-narrow"):
+                out = out_dir / f"{base}-{theme}.svg"
+                write_svg(out, build_about(f"{base}.svg", theme))
+                generated.append(out)
 
-        # Skills
-        for base in ("skills", "skills-narrow"):
-            out = ASSETS / f"{base}-{theme}.svg"
-            write_svg(out, build_skills(f"{base}.svg", theme))
-            generated.append(out)
+            # Skills
+            for base in ("skills", "skills-narrow"):
+                out = out_dir / f"{base}-{theme}.svg"
+                write_svg(out, build_skills(f"{base}.svg", theme))
+                generated.append(out)
 
-        # Contact buttons
-        for btn in ("linkedin", "x", "email", "portfolio"):
-            out = ASSETS / f"contact-{btn}-{theme}.svg"
-            write_svg(out, build_contact_button(btn, theme))
-            generated.append(out)
+            # Contact buttons
+            for btn in ("linkedin", "x", "email", "portfolio"):
+                out = out_dir / f"contact-{btn}-{theme}.svg"
+                write_svg(out, build_contact_button(btn, theme))
+                generated.append(out)
 
-        # Project tags (exclude already-generated -light/-dark files)
-        for tag_path in sorted(ASSETS.glob("tag-*.svg")):
-            if tag_path.stem.endswith(("-light", "-dark")):
-                continue
-            out = ASSETS / f"{tag_path.stem}-{theme}.svg"
-            write_svg(out, build_tag(tag_path, theme))
-            generated.append(out)
+            # Project tags (exclude already-generated -light/-dark files)
+            for tag_path in sorted(ASSETS.glob("tag-*.svg")):
+                if tag_path.stem.endswith(("-light", "-dark")):
+                    continue
+                out = out_dir / f"{tag_path.stem}-{theme}.svg"
+                write_svg(out, build_tag(tag_path, theme))
+                generated.append(out)
 
     # Report sizes
-    print(f"Generated {len(generated)} themed SVGs:")
+    print(f"Generated {len(generated)} SVGs:")
     oversized = []
     for path in sorted(generated):
         sz = path.stat().st_size

@@ -1,0 +1,74 @@
+name: Update seasonal theme
+
+on:
+  schedule:
+    - cron: "35 18 * * *" # 00:05 IST daily
+    - cron: "35 20 * * *" # 02:05 IST backup run
+  workflow_dispatch:
+    inputs:
+      season:
+        description: "Season override (default: auto by IST date)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - none
+          - christmas
+          - holi
+          - diwali
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seasonal-theme
+  cancel-in-progress: false
+
+jobs:
+  season:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Resolve today's IST date and active season
+        id: resolve
+        run: |
+          python - <<'PY'
+          import json, os, sys
+          sys.path.insert(0, "scripts")
+          from seasons.dates import emit_warnings, get_today_for_tz, resolve_season
+
+          requested = os.environ.get("INPUT_SEASON", "auto") or "auto"
+          ist_today = get_today_for_tz("Asia/Kolkata")
+          resolved, warnings = resolve_season(ist_today)
+          emit_warnings(warnings)
+
+          active = resolved if requested == "auto" else requested
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"date={ist_today.isoformat()}\n")
+              fh.write(f"year={ist_today.year}\n")
+              fh.write(f"season={active}\n")
+          print(f"IST date: {ist_today.isoformat()} | requested: {requested} | active: {active}")
+          PY
+        env:
+          INPUT_SEASON: ${{ inputs.season || 'auto' }}
+
+      - name: Build seasonal header and footer SVGs
+        run: python scripts/build-theme.py --season "${{ steps.resolve.outputs.season }}" --date "${{ steps.resolve.outputs.date }}"
+
+      - name: Update cache-busting query param in README.md
+        run: python scripts/update-readme-season.py --season "${{ steps.resolve.outputs.season }}" --year "${{ steps.resolve.outputs.year }}"
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/header-light.svg assets/header-dark.svg assets/header-narrow-light.svg assets/header-narrow-dark.svg assets/footer-light.svg assets/footer-dark.svg assets/footer-narrow-light.svg assets/footer-narrow-dark.svg README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Update seasonal theme: ${{ steps.resolve.outputs.season }}-${{ steps.resolve.outputs.year }}"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          else
+            echo "No seasonal changes to commit."
+          fi
