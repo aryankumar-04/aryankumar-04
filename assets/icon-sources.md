@@ -5,6 +5,7 @@
 - [OpenAI brand assets](https://openai.com/brand/) supply the OpenAI blossom.
 - [Google Cloud Firestore icon via Iconyz](https://iconyz.com/icons/gcp/firestore) supplies Firestore.
 - [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LinkedIn_icon.svg) supplies the LinkedIn mark.
+- [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gmail_icon_(2020).svg) supplies the Gmail 2020 mark (`assets/logos/gmail.svg`).
 - The portfolio mark is the supplied `white.svg` artwork, inlined verbatim.
 - [Lucide](https://lucide.dev/) (ISC license) supplies neutral UI icons for **REST APIs** (`network`), **JDBC** (`server`), **SQL** (`database`) and **Whisper** (`audio-waveform`) because no official brand logo exists for them in Simple Icons or Devicon.
 

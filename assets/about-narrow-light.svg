@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 174" width="100%" role="img" aria-label="Hi, I'm Aryan, a software engineer from India. I build web apps, desktop tools and computer vision projects.">
+<defs>
+  <clipPath id="panel-clip"><rect x="1" y="1" width="398" height="172" rx="11.5"/></clipPath>
+  <clipPath id="cp-m1"><rect class="rc-m1" x="20" y="42" width="68.0" height="27"/></clipPath>
+  <clipPath id="cp-m2a"><rect class="rc-m2a" x="20" y="68" width="263.7" height="26"/></clipPath>
+  <clipPath id="cp-m2b"><rect class="rc-m2b" x="20" y="88" width="86.7" height="26"/></clipPath>
+  <clipPath id="cp-m3a"><rect class="rc-m3a" x="20" y="114" width="252.2" height="25"/></clipPath>
+  <clipPath id="cp-m3b"><rect class="rc-m3b" x="20" y="133" width="180.7" height="25"/></clipPath>
+</defs>
+<style>
+  text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  .cur { visibility: hidden; }
+  @keyframes cblink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.1; } }
+  .rc-m1{animation:rev-m1 12.5s infinite}@keyframes rev-m1{0%{width:0px;animation-timing-function:steps(8,end)}3.200%{width:66.0px;animation-timing-function:step-end}99.5%{width:66.0px}100%{width:0px}}
+.cur-m1{animation:cmov-m1 12.5s infinite,cvis-m1 12.5s linear infinite,cblink 0.85s steps(2,start) infinite}@keyframes cmov-m1{0%,0.000%{transform:translateX(0px);animation-timing-function:steps(8,end)}3.200%,100%{transform:translateX(66.0px)}}@keyframes cvis-m1{0%,5.920%{visibility:visible}5.930%,100%{visibility:hidden}}
+.rc-m2a{animation:rev-m2a 12.5s infinite}@keyframes rev-m2a{0%,6.000%{width:0px;animation-timing-function:steps(34,end)}19.600%{width:261.7px;animation-timing-function:step-end}99.5%{width:261.7px}100%{width:0px}}
+.cur-m2a{animation:cmov-m2a 12.5s infinite,cvis-m2a 12.5s linear infinite,cblink 0.85s steps(2,start) infinite}@keyframes cmov-m2a{0%,6.000%{transform:translateX(0px);animation-timing-function:steps(34,end)}19.600%,100%{transform:translateX(261.7px)}}@keyframes cvis-m2a{0%,5.990%{visibility:hidden}6.000%,19.520%{visibility:visible}19.530%,100%{visibility:hidden}}
+.rc-m2b{animation:rev-m2b 12.5s infinite}@keyframes rev-m2b{0%,19.600%{width:0px;animation-timing-function:steps(11,end)}24.000%{width:84.7px;animation-timing-function:step-end}99.5%{width:84.7px}100%{width:0px}}
+.cur-m2b{animation:cmov-m2b 12.5s infinite,cvis-m2b 12.5s linear infinite,cblink 0.85s steps(2,start) infinite}@keyframes cmov-m2b{0%,19.600%{transform:translateX(0px);animation-timing-function:steps(11,end)}24.000%,100%{transform:translateX(84.7px)}}@keyframes cvis-m2b{0%,19.590%{visibility:hidden}19.600%,26.720%{visibility:visible}26.730%,100%{visibility:hidden}}
+.rc-m3a{animation:rev-m3a 12.5s infinite}@keyframes rev-m3a{0%,26.800%{width:0px;animation-timing-function:steps(35,end)}40.800%{width:250.2px;animation-timing-function:step-end}99.5%{width:250.2px}100%{width:0px}}
+.cur-m3a{animation:cmov-m3a 12.5s infinite,cvis-m3a 12.5s linear infinite,cblink 0.85s steps(2,start) infinite}@keyframes cmov-m3a{0%,26.800%{transform:translateX(0px);animation-timing-function:steps(35,end)}40.800%,100%{transform:translateX(250.2px)}}@keyframes cvis-m3a{0%,26.790%{visibility:hidden}26.800%,40.720%{visibility:visible}40.730%,100%{visibility:hidden}}
+.rc-m3b{animation:rev-m3b 12.5s infinite}@keyframes rev-m3b{0%,40.800%{width:0px;animation-timing-function:steps(25,end)}50.800%{width:178.7px;animation-timing-function:step-end}99.5%{width:178.7px}100%{width:0px}}
+.cur-m3b{animation:cmov-m3b 12.5s infinite,cvis-m3b 12.5s linear infinite,cblink 0.85s steps(2,start) infinite}@keyframes cmov-m3b{0%,40.800%{transform:translateX(0px);animation-timing-function:steps(25,end)}50.800%,99.5%{transform:translateX(178.7px)}100%{transform:translateX(0px)}}@keyframes cvis-m3b{0%,40.790%{visibility:hidden}40.800%,99.5%{visibility:visible}100%{visibility:hidden}}
+  @media (prefers-reduced-motion: reduce) {
+    rect, .cur { animation: none !important; }
+    .rc-m1{width:66.0px!important} .cur-m1{visibility:hidden!important} .rc-m2a{width:261.7px!important} .cur-m2a{visibility:hidden!important} .rc-m2b{width:84.7px!important} .cur-m2b{visibility:hidden!important} .rc-m3a{width:250.2px!important} .cur-m3a{visibility:hidden!important} .rc-m3b{width:178.7px!important} .cur-m3b{visibility:visible!important;opacity:1!important;transform:translateX(178.7px)!important}
+  }
+</style>
+<rect x="0.5" y="0.5" width="399" height="173" rx="12" fill="#FFFCF0" stroke="#E6E4D9" stroke-width="1"/>
+<g clip-path="url(#panel-clip)"><rect x="0" y="0" width="400" height="36" fill="#F2F0E5"/></g>
+<rect x="0.5" y="0.5" width="399" height="173" rx="12" fill="none" stroke="#E6E4D9" stroke-width="1"/>
+<line x1="1" y1="36.5" x2="399" y2="36.5" stroke="#E6E4D9" stroke-width="1"/>
+<circle cx="22" cy="19" r="4" fill="#AF3029"/>
+<circle cx="36" cy="19" r="4" fill="#AD8301"/>
+<circle cx="50" cy="19" r="4" fill="#66800B"/>
+<text x="68" y="23" font-size="12" fill="#6F6E69">about.sh</text>
+<g clip-path="url(#cp-m1)"><text x="20" y="61" font-size="15" textLength="66.0" lengthAdjust="spacing"><tspan fill="#BC5215" font-weight="700">$ </tspan><tspan fill="#205EA6" font-weight="600">whoami</tspan></text></g>
+<rect class="cur cur-m1" x="23" y="46" width="7" height="17" rx="1.5" fill="#BC5215"/>
+<g clip-path="url(#cp-m2a)"><text x="20" y="86" font-size="14" textLength="261.7" lengthAdjust="spacing"><tspan fill="#100F0F">Hi, I'm </tspan><tspan fill="#205EA6" font-weight="700">Aryan</tspan><tspan fill="#100F0F">, a software engineer</tspan></text></g>
+<rect class="cur cur-m2a" x="23" y="72" width="7" height="16" rx="1.5" fill="#BC5215"/>
+<g clip-path="url(#cp-m2b)"><text x="20" y="106" font-size="14" textLength="84.7" lengthAdjust="spacing"><tspan fill="#100F0F">from India.</tspan></text></g>
+<rect class="cur cur-m2b" x="23" y="92" width="7" height="16" rx="1.5" fill="#BC5215"/>
+<g clip-path="url(#cp-m3a)"><text x="20" y="131" font-size="13" textLength="250.2" lengthAdjust="spacing"><tspan fill="#6F6E69">I build web apps, desktop tools and</tspan></text></g>
+<rect class="cur cur-m3a" x="23" y="118" width="7" height="15" rx="1.5" fill="#BC5215"/>
+<g clip-path="url(#cp-m3b)"><text x="20" y="150" font-size="13" textLength="178.7" lengthAdjust="spacing"><tspan fill="#6F6E69">computer vision projects.</tspan></text></g>
+<rect class="cur cur-m3b" x="23" y="137" width="7" height="15" rx="1.5" fill="#BC5215"/>
+</svg>

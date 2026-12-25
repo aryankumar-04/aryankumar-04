@@ -1,9 +1,18 @@
-import sys
-from pathlib import Path
-import xml.etree.ElementTree as ET
+#!/usr/bin/env python3
+"""Validate generated profile stats & streak SVG cards."""
 
-directory = Path(sys.argv[1])
-bad_phrases = (
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+REQUIRED_CARDS = (
+    "stats-light.svg",
+    "stats-dark.svg",
+    "streak-light.svg",
+    "streak-dark.svg",
+)
+
+BAD_PHRASES = (
     "something went wrong",
     "error fetching",
     "could not fetch",
@@ -11,7 +20,9 @@ bad_phrases = (
     "rate limit",
     "invalid user",
 )
-for name in ("stats.svg", "streak.svg"):
+
+directory = Path(sys.argv[1])
+for name in REQUIRED_CARDS:
     path = directory / name
     if not path.is_file():
         raise SystemExit(f"Missing profile card: {path}")
@@ -19,6 +30,7 @@ for name in ("stats.svg", "streak.svg"):
     content = path.read_text(encoding="utf-8").lower()
     if root.tag != "{http://www.w3.org/2000/svg}svg" or "viewbox" not in content:
         raise SystemExit(f"Invalid SVG structure: {path}")
-    if any(msg in content for msg in bad_phrases):
+    if any(msg in content for msg in BAD_PHRASES):
         raise SystemExit(f"Error card detected: {path}")
-print("Validated stats.svg and streak.svg successfully.")
+
+print(f"Validated {', '.join(REQUIRED_CARDS)} successfully.")

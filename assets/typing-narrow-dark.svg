@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 78" width="100%" role="img" aria-label="Software Engineer, AI &amp; Computer Vision, Full-Stack Development">
+<defs>
+  <clipPath id="panel-clip"><rect x="1" y="1" width="398" height="76" rx="11.5"/></clipPath>
+  <clipPath id="tp0"><rect class="tc0" x="46" y="39" width="153.3" height="28"/></clipPath>
+  <clipPath id="tp1"><rect class="tc1" x="46" y="39" width="180.0" height="28"/></clipPath>
+  <clipPath id="tp2"><rect class="tc2" x="46" y="39" width="197.8" height="28"/></clipPath>
+</defs>
+<style>
+  text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  .role { opacity: 0; }
+  .r0 { opacity: 1; }
+  
+.r0{animation:role0 12.0s linear infinite}
+.tc0{animation:type0 12.0s steps(17,end) infinite}
+.c0{animation:move0 12.0s steps(17,end) infinite,blink 0.9s steps(2,start) infinite}
+@keyframes role0{0%,0.000%{opacity:0}0.050%,33.250%{opacity:1}33.333%,100%{opacity:0}}
+@keyframes type0{0%,0.000%{width:0px}13.000%,27.500%{width:153.3px}32.800%,100%{width:0px}}
+@keyframes move0{0%,0.000%{transform:translateX(0px)}13.000%,27.500%{transform:translateX(153.3px)}32.800%,100%{transform:translateX(0px)}}
+
+.r1{animation:role1 12.0s linear infinite}
+.tc1{animation:type1 12.0s steps(20,end) infinite}
+.c1{animation:move1 12.0s steps(20,end) infinite,blink 0.9s steps(2,start) infinite}
+@keyframes role1{0%,33.333%{opacity:0}33.383%,66.583%{opacity:1}66.666%,100%{opacity:0}}
+@keyframes type1{0%,33.333%{width:0px}46.333%,60.833%{width:180.0px}66.133%,100%{width:0px}}
+@keyframes move1{0%,33.333%{transform:translateX(0px)}46.333%,60.833%{transform:translateX(180.0px)}66.133%,100%{transform:translateX(0px)}}
+
+.r2{animation:role2 12.0s linear infinite}
+.tc2{animation:type2 12.0s steps(22,end) infinite}
+.c2{animation:move2 12.0s steps(22,end) infinite,blink 0.9s steps(2,start) infinite}
+@keyframes role2{0%,66.667%{opacity:0}66.717%,99.917%{opacity:1}100.000%,100%{opacity:0}}
+@keyframes type2{0%,66.667%{width:0px}79.667%,94.167%{width:197.8px}99.467%,100%{width:0px}}
+@keyframes move2{0%,66.667%{transform:translateX(0px)}79.667%,94.167%{transform:translateX(197.8px)}99.467%,100%{transform:translateX(0px)}}
+
+  @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+  @media (prefers-reduced-motion: reduce) {
+    .role, .cur, rect { animation: none !important; }
+    .role { opacity: 0 !important; }
+    .r0 { opacity: 1 !important; }
+    .tc0 { width: 153.3px !important; }
+    .c0 { transform: translateX(153.3px) !important; opacity: 1 !important; }
+  }
+</style>
+<rect x="0.5" y="0.5" width="399" height="77" rx="12" fill="#100F0F" stroke="#282726" stroke-width="1"/>
+<g clip-path="url(#panel-clip)"><rect x="0" y="0" width="400" height="33" fill="#1C1B1A"/></g>
+<rect x="0.5" y="0.5" width="399" height="77" rx="12" fill="none" stroke="#282726" stroke-width="1"/>
+<circle cx="20" cy="17" r="3.8" fill="#D14D41"/>
+<circle cx="34" cy="17" r="3.8" fill="#D0A215"/>
+<circle cx="48" cy="17" r="3.8" fill="#879A39"/>
+<text x="64" y="21" font-size="11.5" fill="#878580">role.sh</text>
+<line x1="1" y1="33.5" x2="399" y2="33.5" stroke="#282726" stroke-width="1"/>
+<text x="22" y="58" font-size="16" fill="#DA702C" font-weight="700">$</text>
+
+
+<g class="role r0">
+  <g clip-path="url(#tp0)">
+    <text x="46" y="58" font-size="15.5" fill="#CECDC3" font-weight="500" textLength="151.3" lengthAdjust="spacing">Software Engineer</text>
+  </g>
+  <rect class="cur c0" x="49" y="43" width="7" height="18" rx="2" fill="#DA702C"/>
+</g>
+<g class="role r1">
+  <g clip-path="url(#tp1)">
+    <text x="46" y="58" font-size="15.5" fill="#CECDC3" font-weight="500" textLength="178.0" lengthAdjust="spacing">AI &amp; Computer Vision</text>
+  </g>
+  <rect class="cur c1" x="49" y="43" width="7" height="18" rx="2" fill="#DA702C"/>
+</g>
+<g class="role r2">
+  <g clip-path="url(#tp2)">
+    <text x="46" y="58" font-size="15.5" fill="#CECDC3" font-weight="500" textLength="195.8" lengthAdjust="spacing">Full-Stack Development</text>
+  </g>
+  <rect class="cur c2" x="49" y="43" width="7" height="18" rx="2" fill="#DA702C"/>
+</g>
+</svg>

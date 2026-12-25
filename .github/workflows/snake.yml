@@ -24,10 +24,15 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#22D3EE&color_dots=#211C40,#3B2869,#623BB0,#8B5CF6,#22D3EE
+            dist/snake-light.svg?color_snake=#BC5215&color_dots=#F2F0E5,#C6DDE8,#66A0C8,#3171B2,#205EA6
+            dist/snake-dark.svg?color_snake=#DA702C&color_dots=#1C1B1A,#12253B,#163B66,#205EA6,#4385BE
+            dist/snake.svg?color_snake=#DA702C&color_dots=#1C1B1A,#12253B,#163B66,#205EA6,#4385BE
 
-      - name: Add dark panel
-        run: python scripts/frame-snake.py dist/snake.svg
+      - name: Add Flexoki panels
+        run: |
+          python scripts/frame-snake.py dist/snake-light.svg light
+          python scripts/frame-snake.py dist/snake-dark.svg dark
+          python scripts/frame-snake.py dist/snake.svg dark
 
       - uses: crazy-max/ghaction-github-pages@v5
         with:

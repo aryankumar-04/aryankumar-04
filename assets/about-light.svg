@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 148" width="100%" role="img" aria-label="Hi, I'm Aryan, a software engineer from India. I build web apps, desktop tools and computer vision projects.">
+<defs>
+  <clipPath id="panel-clip"><rect x="1" y="1" width="998" height="146" rx="11.5"/></clipPath>
+  <clipPath id="cp-d1"><rect class="rc-d1" x="28" y="48" width="72.4" height="28"/></clipPath>
+  <clipPath id="cp-d2"><rect class="rc-d2" x="28" y="76" width="432.0" height="28"/></clipPath>
+  <clipPath id="cp-d3"><rect class="rc-d3" x="28" y="104" width="521.8" height="27"/></clipPath>
+</defs>
+<style>
+  text { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+  .cur { visibility: hidden; }
+  @keyframes cblink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.1; } }
+  .rc-d1{animation:rev-d1 12.5s infinite}@keyframes rev-d1{0%{width:0px;animation-timing-function:steps(8,end)}3.200%{width:70.4px;animation-timing-function:step-end}99.5%{width:70.4px}100%{width:0px}}
+.cur-d1{animation:cmov-d1 12.5s infinite,cvis-d1 12.5s linear infinite,cblink 0.85s steps(2,start) infinite}@keyframes cmov-d1{0%,0.000%{transform:translateX(0px);animation-timing-function:steps(8,end)}3.200%,100%{transform:translateX(70.4px)}}@keyframes cvis-d1{0%,5.920%{visibility:visible}5.930%,100%{visibility:hidden}}
+.rc-d2{animation:rev-d2 12.5s infinite}@keyframes rev-d2{0%,6.000%{width:0px;animation-timing-function:steps(46,end)}24.400%{width:430.0px;animation-timing-function:step-end}99.5%{width:430.0px}100%{width:0px}}
+.cur-d2{animation:cmov-d2 12.5s infinite,cvis-d2 12.5s linear infinite,cblink 0.85s steps(2,start) infinite}@keyframes cmov-d2{0%,6.000%{transform:translateX(0px);animation-timing-function:steps(46,end)}24.400%,100%{transform:translateX(430.0px)}}@keyframes cvis-d2{0%,5.990%{visibility:hidden}6.000%,27.120%{visibility:visible}27.130%,100%{visibility:hidden}}
+.rc-d3{animation:rev-d3 12.5s infinite}@keyframes rev-d3{0%,27.200%{width:0px;animation-timing-function:steps(61,end)}51.600%{width:519.8px;animation-timing-function:step-end}99.5%{width:519.8px}100%{width:0px}}
+.cur-d3{animation:cmov-d3 12.5s infinite,cvis-d3 12.5s linear infinite,cblink 0.85s steps(2,start) infinite}@keyframes cmov-d3{0%,27.200%{transform:translateX(0px);animation-timing-function:steps(61,end)}51.600%,99.5%{transform:translateX(519.8px)}100%{transform:translateX(0px)}}@keyframes cvis-d3{0%,27.190%{visibility:hidden}27.200%,99.5%{visibility:visible}100%{visibility:hidden}}
+  @media (prefers-reduced-motion: reduce) {
+    rect, .cur { animation: none !important; }
+    .rc-d1{width:70.4px!important} .cur-d1{visibility:hidden!important} .rc-d2{width:430.0px!important} .cur-d2{visibility:hidden!important} .rc-d3{width:519.8px!important} .cur-d3{visibility:visible!important;opacity:1!important;transform:translateX(519.8px)!important}
+  }
+</style>
+<rect x="0.5" y="0.5" width="999" height="147" rx="12" fill="#FFFCF0" stroke="#E6E4D9" stroke-width="1"/>
+<g clip-path="url(#panel-clip)"><rect x="0" y="0" width="1000" height="38" fill="#F2F0E5"/></g>
+<rect x="0.5" y="0.5" width="999" height="147" rx="12" fill="none" stroke="#E6E4D9" stroke-width="1"/>
+<line x1="1" y1="38.5" x2="999" y2="38.5" stroke="#E6E4D9" stroke-width="1"/>
+<circle cx="26" cy="20" r="4.5" fill="#AF3029"/>
+<circle cx="42" cy="20" r="4.5" fill="#AD8301"/>
+<circle cx="58" cy="20" r="4.5" fill="#66800B"/>
+<text x="82" y="25" font-size="13" fill="#6F6E69">about.sh</text>
+<g clip-path="url(#cp-d1)"><text x="28" y="68" font-size="16" textLength="70.4" lengthAdjust="spacing"><tspan fill="#BC5215" font-weight="700">$ </tspan><tspan fill="#205EA6" font-weight="600">whoami</tspan></text></g>
+<rect class="cur cur-d1" x="31" y="52" width="8" height="18" rx="1.5" fill="#BC5215"/>
+<g clip-path="url(#cp-d2)"><text x="28" y="96" font-size="17" textLength="430.0" lengthAdjust="spacing"><tspan fill="#100F0F">Hi, I'm </tspan><tspan fill="#205EA6" font-weight="700">Aryan</tspan><tspan fill="#100F0F">, a software engineer from India.</tspan></text></g>
+<rect class="cur cur-d2" x="31" y="80" width="8" height="18" rx="1.5" fill="#BC5215"/>
+<g clip-path="url(#cp-d3)"><text x="28" y="123" font-size="15.5" textLength="519.8" lengthAdjust="spacing"><tspan fill="#6F6E69">I build web apps, desktop tools and computer vision projects.</tspan></text></g>
+<rect class="cur cur-d3" x="31" y="108" width="8" height="17" rx="1.5" fill="#BC5215"/>
+</svg>
