@@ -10,12 +10,28 @@ and emits ``-light.svg`` and ``-dark.svg`` variants without relying on
 from __future__ import annotations
 
 import re
+import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 LOGOS = ASSETS / "logos"
+SCRIPTS = Path(__file__).resolve().parent
+if str(SCRIPTS) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS))
+
+from seasons import christmas
+
+# Season switch for header & footer SVGs (does NOT auto-switch by date).
+# Set to "none" to restore the default code-matrix design, or pick a season
+# registered in SEASONS below (e.g. "christmas").
+# After changing, rebuild from repo root:  python scripts/build-theme.py
+SEASON = "christmas"
+
+SEASONS = {
+    "christmas": christmas,
+}
 
 # Official Flexoki palette — UI colours MUST come exclusively from this dict.
 PALETTE = {
@@ -1009,15 +1025,29 @@ def build_tag(src_path: Path, theme: str) -> str:
 
 def main() -> None:
     generated: list[Path] = []
+    season_mod = SEASONS.get(SEASON)
+    if SEASON != "none" and season_mod is None:
+        valid = ", ".join(["none", *sorted(SEASONS)])
+        raise SystemExit(f"Unknown SEASON {SEASON!r}. Valid options: {valid}")
 
     for theme in ("light", "dark"):
-        # Header & footer (new pixel matrix + terminal stream, no waves)
-        for out_name, builder in (
-            (f"header-{theme}.svg", build_header_wide),
-            (f"header-narrow-{theme}.svg", build_header_narrow),
-            (f"footer-{theme}.svg", build_footer_wide),
-            (f"footer-narrow-{theme}.svg", build_footer_narrow),
-        ):
+        # Header & footer (seasonal Easter egg when SEASON != "none")
+        if season_mod is not None:
+            p = PALETTE[theme]
+            hf_builders = (
+                (f"header-{theme}.svg", lambda t, _m=season_mod, _p=p: _m.build_header_wide(t, _p)),
+                (f"header-narrow-{theme}.svg", lambda t, _m=season_mod, _p=p: _m.build_header_narrow(t, _p)),
+                (f"footer-{theme}.svg", lambda t, _m=season_mod, _p=p: _m.build_footer_wide(t, _p)),
+                (f"footer-narrow-{theme}.svg", lambda t, _m=season_mod, _p=p: _m.build_footer_narrow(t, _p)),
+            )
+        else:
+            hf_builders = (
+                (f"header-{theme}.svg", build_header_wide),
+                (f"header-narrow-{theme}.svg", build_header_narrow),
+                (f"footer-{theme}.svg", build_footer_wide),
+                (f"footer-narrow-{theme}.svg", build_footer_narrow),
+            )
+        for out_name, builder in hf_builders:
             out = ASSETS / out_name
             write_svg(out, builder(theme))
             generated.append(out)
