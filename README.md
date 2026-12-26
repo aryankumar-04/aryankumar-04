@@ -16,14 +16,22 @@
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/aryankumar-04/watchparty-website"><img src="./assets/watch-party.png" alt="Watch Party project preview" width="100%"></a>
+<a href="https://github.com/aryankumar-04/watchparty-website"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/watch_party_dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/watch_party_white.gif">
+  <img src="./assets/watch_party_white.gif" alt="Watch Party preview" width="100%">
+</picture></a>
 <h3>Watch Party</h3>
 <p>A Hyperbeam-inspired room to watch local videos in sync, with chat and calls.</p>
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-react-0-dark.svg"><img src="./assets/tag-react-0-light.svg" alt="React" height="24"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-firebase-1-dark.svg"><img src="./assets/tag-firebase-1-light.svg" alt="Firebase" height="24"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-socket-io-2-dark.svg"><img src="./assets/tag-socket-io-2-light.svg" alt="Socket.IO" height="24"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-livekit-3-dark.svg"><img src="./assets/tag-livekit-3-light.svg" alt="LiveKit" height="24"></picture></p>
 <p><a href="https://github.com/aryankumar-04/watchparty-website"><b>Code</b></a> &nbsp;|&nbsp; <a href="https://watchparty-frontend-dxio.onrender.com/"><b>Live Demo</b></a></p>
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/aryankumar-04/Arch"><img src="./assets/arch_dashboard.png" alt="Arch project preview" width="100%"></a>
+<a href="https://github.com/aryankumar-04/Arch"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/arch_dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/arch_white.gif">
+  <img src="./assets/arch_white.gif" alt="Arch preview" width="100%">
+</picture></a>
 <h3>Arch</h3>
 <p>A personal dashboard for tasks, journal, gym, coding, expenses and more.</p>
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-react-0-dark.svg"><img src="./assets/tag-react-0-light.svg" alt="React" height="24"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-firebase-1-dark.svg"><img src="./assets/tag-firebase-1-light.svg" alt="Firebase" height="24"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-zustand-2-dark.svg"><img src="./assets/tag-zustand-2-light.svg" alt="Zustand" height="24"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-vite-3-dark.svg"><img src="./assets/tag-vite-3-light.svg" alt="Vite" height="24"></picture></p>
@@ -32,7 +40,11 @@
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/aryankumar-04/pinterest-style-viewer"><img src="./assets/mosaic.png" alt="Mosaic project preview" width="100%"></a>
+<a href="https://github.com/aryankumar-04/pinterest-style-viewer"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pinterest_view_dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pinterest_view_light.gif">
+  <img src="./assets/pinterest_view_light.gif" alt="Mosaic preview" width="100%">
+</picture></a>
 <h3>Mosaic</h3>
 <p>An offline, Pinterest-style gallery for the images on your computer.</p>
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-react-0-dark.svg"><img src="./assets/tag-react-0-light.svg" alt="React" height="24"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-typescript-1-dark.svg"><img src="./assets/tag-typescript-1-light.svg" alt="TypeScript" height="24"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-express-2-dark.svg"><img src="./assets/tag-express-2-light.svg" alt="Express" height="24"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tag-clip-4-dark.svg"><img src="./assets/tag-clip-4-light.svg" alt="CLIP" height="24"></picture></p>
